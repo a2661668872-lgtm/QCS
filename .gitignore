@@ -64,3 +64,15 @@ storage-state.json
 /.tmp*/
 /tmp_qcs_*
 **/validation-deps/
+
+# ── 大体积视频与工程文件（仅保留本地，不推上 GitHub）──
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.flv
+*.wmv
+*.webm
+*.prproj
+*.drp
+
